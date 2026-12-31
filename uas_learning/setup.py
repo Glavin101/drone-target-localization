@@ -25,6 +25,7 @@ setup(
     entry_points={
         'console_scripts': [
         	'altitude_publisher = uas_learning.altitude_publisher:main',
+		'altitude_alarm = uas_learning.altitude_alarm:main',
         ],
     },
 )
